@@ -1,16 +1,12 @@
 {
-    "locals": {
-        "foo": "bar",
-        "page_size": 5
-    },
-    "views": {
-        "blog.html": {
-            "url": "/blog"
-        }
-    },
-    "version": "1.2.0",
-    "author": "me",
-    "scripts": {
-        "build": "x"
+  "name": "st-b",
+  "locals": {
+    "foo": "bar",
+    "page_size": 5
+  },
+  "views": {
+    "blog.html": {
+      "url": "/blog"
     }
+  }
 }
