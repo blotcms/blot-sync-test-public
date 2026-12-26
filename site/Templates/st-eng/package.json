@@ -1,1 +1,4 @@
-{"locals":{"logo":"/logo.png","fmt":"YYYY-MM","page_size":"2"},"views":{"param.html":{"url":"/p/:postName"}}}
+{
+  "locals": {"logo": "/new-logo.png"},,
+  "views": {"param.html": {"url": "/half-typed"}}
+}
