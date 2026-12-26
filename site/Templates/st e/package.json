@@ -1,1 +1,17 @@
-{"locals":{"foo":"NEW"},,}
+{
+  "name": "st e",
+  "locals": {
+    "foo": "F"
+  },
+  "views": {
+    "blog.html": {
+      "url": "/journal",
+      "locals": {
+        "bar": "B"
+      },
+      "partials": {
+        "note": "N"
+      }
+    }
+  }
+}
