@@ -1,1 +1,1 @@
-{"enabled":true,"locals":{"foo":"bar"},"views":{"blog.html":{"url":"/blog"}}}
+{"locals":{"foo":"bar"},"views":{"blog.html":{"url":"/blog"}}}
