@@ -1,8 +1,0 @@
-all={{all_entries.length}} recent={{recent_entries.length}} latest={{latest_entry.title}} / {{#latest_entry}}{{title}}{{#next}} next:{{title}}{{/next}}{{#previous}} prev:{{title}}{{/previous}}{{/latest_entry}}
-tags={{#all_tags}}{{tag}}({{total}}/{{entries.length}}){{#entries}}<{{title}}>{{/entries}};{{/all_tags}}
-pop={{#popular_tags}}{{name}}:{{total}};{{/popular_tags}}
-arch={{#archives}}{{year}}{{#months}} {{month}}{{#entries}}<{{title}}>{{/entries}}{{/months}};{{/archives}}
-updated={{#updated}}YYYY{{/updated}} {{updated}}
-partial-in-loop={{#all_entries}}{{> row}}{{/all_entries}}
-html={{#recent_entries}}{{#encode_xml}}{{{html}}}{{/encode_xml}}{{/recent_entries}}
-dates={{#recent_entries}}{{#formatUpdated}}[at] YYYY{{/formatUpdated}}{{#formatCreated}}YY{{/formatCreated}};{{/recent_entries}}
