@@ -1,0 +1,34 @@
+{{#entry}}id={{id}}
+guid={{guid}}
+path={{path}}
+title={{title}}
+url={{url}}
+tags={{#tags}}[{{tag}}|{{name}}|{{slug}}|{{url}}|{{first}}|{{last}}]{{/tags}}
+absoluteURL={{absoluteURL}}
+date={{date}}
+dateStamp={{dateStamp}}
+formatDate={{#formatDate}}MMMM Do, YYYY{{/formatDate}}
+formatUpdated={{#formatUpdated}}YYYY{{/formatUpdated}}
+formatCreated={{#formatCreated}}YYYY{{/formatCreated}}
+name={{name}}
+size={{size}}
+created={{created}}
+updated={{updated}}
+summary={{summary}}
+titleTag={{titleTag}}
+body={{body}}
+teaser={{teaser}}
+teaserBody={{teaserBody}}
+more={{more}}
+slug={{slug}}
+permalink={{permalink}}
+index={{index}}
+menu={{menu}} page={{page}} deleted={{deleted}} draft={{draft}} scheduled={{scheduled}}
+tagged={{#tagged.Apple}}A{{/tagged.Apple}}{{#tagged.apple}}a{{/tagged.apple}}{{#tagged.multi-word}}m{{/tagged.multi-word}}{{#tagged.Multi Word}}M{{/tagged.Multi Word}}
+meta={{metadata.Custom}}|{{metadata.custom}}|{{metadata.my key}}
+next={{next.title}} prev={{previous.title}}
+backlinks={{#backlinks}}{{title}},{{/backlinks}}
+uri={{#encode_uri_component}}
+{{title}}
+{{/encode_uri_component}}
+{{/entry}}
