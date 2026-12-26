@@ -1,4 +1,13 @@
 {
-  "locals": {"logo": "/new-logo.png"},,
-  "views": {"param.html": {"url": "/half-typed"}}
+  "name": "st-eng",
+  "locals": {
+    "logo": "/logo.png",
+    "fmt": "YYYY-MM",
+    "page_size": "2"
+  },
+  "views": {
+    "param.html": {
+      "url": "/p/:postname"
+    }
+  }
 }
