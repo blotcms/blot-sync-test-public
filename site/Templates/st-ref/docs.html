@@ -1,0 +1,19 @@
+all_posts={{#all_posts}}{{title}},{{/all_posts}}
+posts={{#posts}}{{title}},{{/posts}}
+embed1={{> /st-two.md}}
+embed2={{> st-two.md}}
+embed3={{> /ST-TWO.md}}
+embed4={{> /missing.md}}
+amp={{& title}}
+comment={{! {{title}} hidden }}after
+multi={{! line one
+line two }}after
+delims={{=<% %>=}}<% title %><%# recent_entries %><% title %>,<%/ recent_entries %><%={{ }}=%>{{title}}
+lambda={{#encode_json}}{{> inc}}{{/encode_json}}
+xml={{#encode_xml}}{{> inc}}{{/encode_xml}}
+nestedlambda={{#encode_uri_component}}{{#encode_json}}a"b{{/encode_json}}{{/encode_uri_component}}
+updated={{#updated}}[year:] YYYY{{/updated}}
+json tag={{#latest_entry}}{{title}}{{/latest_entry}} dot={{#recent_entries.length}}{{recent_entries.length}}{{/recent_entries.length}}
+idx={{#recent_entries}}{{index}}{{^last}},{{/last}}{{/recent_entries}}
+first={{#recent_entries}}{{#first}}F:{{title}}{{/first}}{{#last}} L:{{title}}{{/last}}{{/recent_entries}}
+idx0={{recent_entries.0.title}}
