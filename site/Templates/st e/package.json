@@ -1,1 +1,1 @@
-{"locals":{"foo":"F"},"views":{"blog.html":{"url":"/journal","locals":{"bar":"B"},"partials":{"note":"N"}}}}
+{"locals":{"foo":"F"}}
