@@ -5,7 +5,7 @@
   },
   "views": {
     "blog.html": {
-      "url": "/journal",
+      "url": "/fromdash",
       "locals": {
         "bar": "B"
       },
