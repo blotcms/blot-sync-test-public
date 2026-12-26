@@ -1,0 +1,17 @@
+1 latest={{{latest_entry.body}}}|
+2 latest#={{#latest_entry}}{{{html}}}{{/latest_entry}}|
+3 idx={{{recent_entries.7.body}}}|
+4 archives={{#archives}}{{#months}}{{#entries}}{{#tagged.apple}}[{{{teaser}}}]{{/tagged.apple}}{{/entries}}{{/months}}{{/archives}}|
+5 all_tags={{#all_tags}}{{#entries}}[{{title}}:{{{teaserBody}}}]{{/entries}}{{/all_tags}}|
+6 popular={{#popular_tags}}{{#entries}}[{{title}}:{{summary}}]{{/entries}}{{/popular_tags}}|
+7 backlinks={{#all_entries}}{{#backlinks}}[{{title}}:{{{body}}}]{{/backlinks}}{{/all_entries}}|
+8 partial={{#all_entries}}{{#tagged.apple}}{{> incb}}{{/tagged.apple}}{{/all_entries}}|
+9 lambda={{#all_entries}}{{#tagged.apple}}{{#encode_json}}{{{body}}}{{/encode_json}}{{/tagged.apple}}{{/all_entries}}|
+10 meta={{#all_entries}}{{metadata.custom}}{{#metadata}}<{{custom}}>{{/metadata}}{{/all_entries}}|
+11 thumb={{#all_entries}}{{#thumbnail.square}}{{width}}x{{height}} {{/thumbnail.square}}{{/all_entries}}|
+12 posts.len={{posts.length}} entries.0={{entries.0.title}} {{{entries.0.html}}}|
+13 delims={{=<% %>=}}<%# all_entries %><%# tagged.apple %><%& body %><%/ tagged.apple %><%/ all_entries %><%={{ }}=%>|
+14 inv={{#all_entries}}{{^html}}NOHTML {{title}}{{/html}}{{/all_entries}}|
+15 more={{#all_entries}}{{#more}}{{title}} {{/more}}{{/all_entries}}|
+16 titleTag={{#all_entries}}{{{titleTag}}}{{/all_entries}}|
+17 dates={{#all_entries}}{{#tagged.apple}}{{date}}/{{#formatDate}}{{date_display}}{{/formatDate}}{{/tagged.apple}}{{/all_entries}}|
